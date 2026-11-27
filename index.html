@@ -13,7 +13,16 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,400&family=Bodoni+Moda:opsz,wght@6..96,400&family=Caveat:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script>document.documentElement.classList.add('js');</script>
+  <script>
+    (function () {
+      var h = document.documentElement;
+      h.classList.add('js');
+      // Animationer er altid slået til – medmindre den besøgende selv har slået dem fra med knappen nederst på siden
+      try { if (localStorage.getItem('animationer') === 'fra') h.classList.add('reduce-motion'); } catch (e) {}
+      // Sikkerhedsnet: hvis scriptet ikke når at starte (fx en meget gammel browser), vises alt indhold alligevel
+      setTimeout(function () { if (!h.classList.contains('ready')) h.classList.remove('js'); }, 6000);
+    })();
+  </script>
 </head>
 <body>
 
@@ -659,6 +668,7 @@
     <footer class="site-footer wrap">
       <span>Belinda Kristensen</span>
       <span class="ai-note">Siden er designet og bygget i samarbejde med AI. Arbejdet og ordene er mine egne.</span>
+      <button type="button" class="motion-toggle" aria-pressed="true" data-cursor="Skift">Animationer: til</button>
       <a href="https://www.behance.net/gallery/255524689/Belinda-Kristensen-Portfolio" target="_blank" rel="noopener" data-cursor="Behance">Portfolio 2026 ↗</a>
     </footer>
   </section>

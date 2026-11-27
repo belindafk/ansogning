@@ -6,7 +6,8 @@
   'use strict';
 
   var root = document.documentElement;
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Animationer kører på alle computere. De slås kun fra, hvis den besøgende selv vælger det (knap i bunden).
+  var reduce = root.classList.contains('reduce-motion');
   var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
@@ -534,4 +535,17 @@
   }
 
   onScroll();
+
+  /* ---------- Knap: animationer til/fra (huskes i browseren) ---------- */
+  $$('.motion-toggle').forEach(function (b) {
+    b.textContent = reduce ? 'Animationer: fra' : 'Animationer: til';
+    b.setAttribute('aria-pressed', String(!reduce));
+    b.addEventListener('click', function () {
+      try { localStorage.setItem('animationer', reduce ? 'til' : 'fra'); } catch (e) {}
+      location.reload();
+    });
+  });
+
+  // Alt er sat op – sikkerhedsnettet i <head> skal ikke træde til
+  root.classList.add('ready');
 })();

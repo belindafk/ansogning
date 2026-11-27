@@ -795,11 +795,19 @@ mark {
 .site-footer a { text-decoration: none; }
 .ai-note { color: var(--muted); text-transform: none; letter-spacing: .02em; font-size: 12px; }
 
-/* ---------- Respektér "reducer bevægelse" ---------- */
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation: none !important; transition-duration: .01s !important; transition-delay: 0s !important; }
-  .js .reveal, .js .split .ln > span, .js .hero-line .ch { opacity: 1; transform: none; }
-  .js .reveal-clip .photo-mask { clip-path: none; }
-  .full-bleed img, .photo-mask img { transform: none; }
+/* ---------- Animationer fra (kun når den besøgende selv vælger det med knappen) ----------
+   Computerens egen "reducer bevægelse"-indstilling slår ikke længere animationerne fra,
+   fordi mange har den slået til uden at vide det. */
+html.reduce-motion { scroll-behavior: auto; }
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after { animation: none !important; transition-duration: .01s !important; transition-delay: 0s !important; }
+.reduce-motion .reveal, .reduce-motion .split .ln > span, .reduce-motion .hero-line .ch { opacity: 1; transform: none; }
+.reduce-motion .reveal-clip .photo-mask { clip-path: none; }
+.reduce-motion .photo-mask img { transform: none; }
+
+.motion-toggle {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
 }
+.motion-toggle::before { content: ""; width: 26px; height: 14px; border-radius: 99px; border: 1px solid currentColor; background: radial-gradient(circle at 70% 50%, currentColor 4px, transparent 4.5px); }
+.reduce-motion .motion-toggle::before { background: radial-gradient(circle at 30% 50%, currentColor 4px, transparent 4.5px); }
+.motion-toggle:hover { color: var(--fg); }
