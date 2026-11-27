@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Belinda Kristensen · Grafisk designer</title>
+  <meta name="description" content="Belinda Kristensen – grafisk designer og mediegrafiker fra Holstebro. Profil, CV og udvalgte projekter.">
+  <!-- Siden skal kun findes via det link, du sender – ikke via Google -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%23fff'%3EBK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,400&family=Bodoni+Moda:opsz,wght@6..96,400&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip" href="#ansogning">Spring til indhold</a>
+
+<!-- Intro-tæppe -->
+<div class="intro" aria-hidden="true">
+  <div class="intro-inner">
+    <span>Belinda Kristensen</span>
+    <span class="intro-count">0</span>
+  </div>
+</div>
+
+<!-- Hængemærke med standarder (vises når man peger på "standarder" i teksten) -->
+<template id="tpl-standarder">
+  <span class="tag-hole" aria-hidden="true"></span>
+  <span class="tag-head">Mærkning jeg kender</span>
+  <span class="tag-row"><b>EN 343</b><span>Regn</span></span>
+  <span class="tag-row"><b>EN ISO 20471</b><span>Synlighed</span></span>
+  <span class="tag-row"><b>EN 14058 · EN 342</b><span>Kulde</span></span>
+  <span class="tag-row"><b>EN ISO 11612</b><span>Varme &amp; flammer</span></span>
+  <span class="tag-row"><b>EN ISO 14116</b><span>Flammespredning</span></span>
+  <span class="tag-row"><b>EN 1149-5</b><span>Antistatisk</span></span>
+  <span class="tag-row"><b>IEC 61482-2</b><span>Lysbue</span></span>
+  <span class="tag-foot">Arbejds- &amp; regntøj</span>
+</template>
+
+<!-- Cursor (kun mus) -->
+<div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
+
+<!-- Header / menu -->
+<header class="site-header">
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <a href="#top" class="logo" data-cursor="Top">Belinda Kristensen</a>
+  <nav class="nav" aria-label="Sektioner">
+    <a href="#ansogning" data-nav="ansogning"><i>01</i>Ansøgning</a>
+    <a href="#profil" data-nav="profil"><i>02</i>Profil</a>
+    <a href="#cv" data-nav="cv"><i>03</i>CV</a>
+    <a href="#kompetencer" data-nav="kompetencer"><i>04</i>Kompetencer</a>
+    <a href="#projekter" data-nav="projekter"><i>05</i>Projekter</a>
+    <a href="#kontakt" data-nav="kontakt"><i>06</i>Kontakt</a>
+  </nav>
+  <button class="menu-btn" aria-expanded="false" aria-controls="mobilmenu"><span>Menu</span></button>
+</header>
+
+<div class="mobile-menu" id="mobilmenu" hidden>
+  <nav aria-label="Sektioner (mobil)">
+    <a href="#ansogning"><i>01</i>Ansøgning</a>
+    <a href="#profil"><i>02</i>Profil</a>
+    <a href="#cv"><i>03</i>CV</a>
+    <a href="#kompetencer"><i>04</i>Kompetencer</a>
+    <a href="#projekter"><i>05</i>Projekter</a>
+    <a href="#kontakt"><i>06</i>Kontakt</a>
+  </nav>
+</div>
+
+<main>
+
+  <!-- ============ FORSIDE ============ -->
+  <section class="hero" id="top" data-bg="#ffffff" data-fg="#0b0b0b">
+    <div class="hero-meta wrap">
+      <span>Portfolio / 2026</span>
+      <span class="hero-to" id="hilsen">Holstebro, DK</span>
+    </div>
+
+    <div class="hero-body wrap">
+      <p class="eyebrow hero-eyebrow">Grafisk designer</p>
+      <h1 class="hero-name" aria-label="Belinda Kristensen">
+        <span class="hero-line" aria-hidden="true">BELINDA</span>
+        <span class="hero-line" aria-hidden="true">KRISTENSEN</span>
+      </h1>
+    </div>
+
+    <div class="hero-foot wrap">
+      <p class="eyebrow">Visuel kommunikation<br>Print &amp; digital</p>
+      <a href="#ansogning" class="scroll-cue" data-cursor="Start">
+        <span>Scroll – start rejsen</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+      <defs><path id="cirkel" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+      <text><textPath href="#cirkel" textLength="482" lengthAdjust="spacing">GRAFISK DESIGNER · MEDIEGRAFIKER · PRINT &amp; DIGITAL · </textPath></text>
+      <circle cx="100" cy="100" r="5"/>
+    </svg>
+  </section>
+
+  <!-- ============ 01 ANSØGNING ============
+       Ret teksten her, når du sender siden til et andet firma. -->
+  <section class="section letter" id="ansogning" data-nav-id="ansogning" data-bg="#ffffff" data-fg="#0b0b0b">
+    <div class="wrap">
+      <div class="section-label reveal"><span>01 / Ansøgning</span></div>
+
+      <div class="letter-grid">
+        <aside class="letter-meta reveal" aria-label="Om ansøgningen">
+          <dl>
+            <div><dt>Til</dt><dd>ELKA</dd></div>
+            <div><dt>Stilling</dt><dd>E-commerce koordinator</dd></div>
+            <div><dt>Fra</dt><dd>Belinda Kristensen<br>Mediegrafiker</dd></div>
+          </dl>
+        </aside>
+
+        <div class="letter-body">
+          <h2 class="display split">
+            <span class="ln"><span>Kære ELKA.</span></span>
+          </h2>
+
+          <div class="letter-text">
+            <p class="reveal">Da jeg så, at I søger en e-commerce koordinator, tænkte jeg, at stillingen samler tre ting, jeg holder af: <mark>det digitale</mark>, <mark>det strukturerede</mark> og <mark>arbejdstøj</mark>.</p>
+            <p class="reveal">Jeg er uddannet mediegrafiker og har været elev hos både OCEAN Textile og Lyngsøe Rainwear, hvor jeg bagefter blev ansat som marketingassistent. Jeg kender derfor <mark>arbejdstøjsbranchen indefra</mark> – også <span class="tip"><button type="button" class="tip-btn" aria-expanded="false" data-cursor="Se">de standarder<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h6.5l5.5 5.5-6.5 6.5L2 8.5z"/><circle cx="5.5" cy="5.5" r="1.2"/></svg></button><span class="tip-pop" hidden></span></span>, tøjet skal leve op til, og som skal stå korrekt i produktdata og på webshoppen.</p>
+            <p class="reveal">Undervejs har jeg vedligeholdt webshop og hjemmeside, <mark>oprettet varer i CMS</mark>, arbejdet med produktdata og PIM, stået for <mark>nyhedsmails</mark> og lagt årshjulet for indhold på sociale medier. Med min grafiske baggrund kan jeg sørge for, at data er i orden, og at det hele ser ordentligt ud.</p>
+            <p class="reveal">Jeg arbejder struktureret og grundigt, sætter mig hurtigt ind i nye systemer og hjælper gerne til på tværs.</p>
+            <p class="reveal">Jeg vil rigtig gerne fortælle mere om, hvad jeg kan bidrage med hos jer.</p>
+          </div>
+
+          <div class="signature reveal">
+            <span>Venlig hilsen</span>
+            <strong>Belinda</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 PROFIL ============ -->
+  <section class="section profil" id="profil" data-nav-id="profil" data-bg="#ffffff" data-fg="#0b0b0b">
+    <div class="wrap">
+      <div class="section-label reveal"><span>02 / Profil</span></div>
+
+      <div class="profil-grid">
+        <h2 class="display split">
+          <span class="ln"><span>Computer-</span></span>
+          <span class="ln"><span>nørd med</span></span>
+          <span class="ln"><span>interesse for</span></span>
+          <span class="ln"><span>design og</span></span>
+          <span class="ln"><span>layout.</span></span>
+        </h2>
+
+        <figure class="profil-photo reveal-clip">
+          <div class="doodle" aria-hidden="true">
+            <span>Mig :-)</span>
+            <svg viewBox="0 0 60 70"><path d="M14 4 C 30 8, 34 22, 22 30 C 10 38, 20 50, 34 46 C 46 42, 40 58, 50 64"/></svg>
+          </div>
+          <div class="photo-mask">
+            <img src="billeder/profil.jpg" alt="Portræt af Belinda i ternet skjorte, der smiler og peger" width="825" height="1328" data-speed="0.06">
+          </div>
+        </figure>
+
+        <div class="profil-text">
+          <p class="reveal">Jeg hedder Belinda og bor i Holstebro. Det digitale har altid været min ting – derfor overskriften.</p>
+          <p class="reveal">Jeg er rolig og nede på jorden, og jeg sætter pris på gode kolleger, humor og en uformel tone.</p>
+        </div>
+      </div>
+
+      <dl class="stats">
+        <div class="stat reveal">
+          <dt><span class="count" data-to="10000" data-suffix="+">0</span></dt>
+          <dd>timer foran en computer</dd>
+        </div>
+        <div class="stat reveal">
+          <dt><span class="count" data-to="4" data-suffix="+">0</span> år</dt>
+          <dd>i arbejds- og regntøjsbranchen</dd>
+        </div>
+        <div class="stat reveal">
+          <dt><span class="count" data-to="2">0</span> katte</dt>
+          <dd>derhjemme – og som regel en energidrik på skrivebordet</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ 03 CV ============ -->
+  <section class="section cv" id="cv" data-nav-id="cv" data-bg="#ffffff" data-fg="#0b0b0b">
+    <div class="wrap">
+      <div class="section-label reveal"><span>03 / CV</span></div>
+      <div class="cv-head">
+        <h2 class="display split">
+          <span class="ln"><span>Erfaring &amp;</span></span>
+          <span class="ln"><span>uddannelse.</span></span>
+        </h2>
+        <p class="lead reveal">Fra elev til ansat – hos to producenter af arbejds- og regntøj. Klik på en linje for at se mere.</p>
+      </div>
+
+      <!-- Milepæle: min vej i branchen -->
+      <ol class="journey reveal" aria-label="Min vej i branchen">
+        <li><span class="j-year">2021</span><strong>Start på uddannelsen</strong><span>Mediegrafiker, Herningsholm Erhvervsskole</span></li>
+        <li><span class="j-year">2021</span><strong>Elev hos OCEAN Textile</strong><span>Jul. 2021 – apr. 2022</span></li>
+        <li><span class="j-year">2023</span><strong>Elev hos Lyngsøe Rainwear</strong><span>Apr. 2023 – 2025</span></li>
+        <li><span class="j-year">2025</span><strong>Uddannet mediegrafiker</strong><span>Erhvervsuddannelse (EUD)</span></li>
+        <li><span class="j-year">2025</span><strong>Ansat som marketingassistent</strong><span>Lyngsøe Rainwear, 2025 – aug. 2026</span></li>
+        <li class="j-now"><span class="j-year">Nu</span><strong>Klar til næste kapitel</strong><span>Søger nyt job</span></li>
+      </ol>
+
+      <h3 class="cv-sub reveal">Arbejdserfaring</h3>
+      <ol class="cv-list">
+        <li class="cv-row reveal">
+          <button class="cv-toggle" aria-expanded="false" data-cursor="Åbn">
+            <span class="cv-year">2025–aug. 2026</span>
+            <span class="cv-main">
+              <strong>Marketingassistent</strong>
+              <span>Webshop, produktdata, nyhedsmails, kataloger og sociale medier.</span>
+            </span>
+            <span class="cv-place">Lyngsøe Rainwear</span>
+            <span class="cv-plus" aria-hidden="true"></span>
+          </button>
+          <div class="cv-more" hidden>
+            <ul>
+              <li>Vedligeholdelse af webshop og hjemmeside</li>
+              <li>Oprettelse af varer i CMS</li>
+              <li>Håndtering af produktdata og erfaring med PIM</li>
+              <li>Ansvarlig for nyhedsmails</li>
+              <li>Årshjul og planlægning af indhold til sociale medier</li>
+              <li>Trykte og digitale marketingmaterialer, herunder kataloger</li>
+              <li>Fotografering og redigering af produktbilleder</li>
+              <li>Grafisk materiale til messer, kampagner og øvrige marketingaktiviteter</li>
+            </ul>
+          </div>
+        </li>
+        <li class="cv-row reveal">
+          <button class="cv-toggle" aria-expanded="false" data-cursor="Åbn">
+            <span class="cv-year">2023–2025</span>
+            <span class="cv-main">
+              <strong>Mediegrafikerelev</strong>
+              <span>Print, digital produktion, billedbehandling, DTP og visuel kommunikation.</span>
+            </span>
+            <span class="cv-place">Lyngsøe Rainwear</span>
+            <span class="cv-plus" aria-hidden="true"></span>
+          </button>
+          <div class="cv-more" hidden>
+            <ul>
+              <li>Kataloger, produktmateriale og kampagner til arbejds- og regntøj</li>
+              <li>Indhold til website, webshop og sociale medier</li>
+              <li>Produktfotografering, fritlægning og billedbehandling</li>
+              <li>Kendskab til standarder og mærkning på arbejdstøj</li>
+            </ul>
+          </div>
+        </li>
+        <li class="cv-row reveal">
+          <button class="cv-toggle" aria-expanded="false" data-cursor="Åbn">
+            <span class="cv-year">2021–2022</span>
+            <span class="cv-main">
+              <strong>Mediegrafikerelev</strong>
+              <span>Elevforløb i starten af min uddannelse (jul. 2021 – apr. 2022).</span>
+            </span>
+            <span class="cv-place">OCEAN Textile</span>
+            <span class="cv-plus" aria-hidden="true"></span>
+          </button>
+          <div class="cv-more" hidden>
+            <ul>
+              <li>Mit første møde med arbejdstøjsbranchen</li>
+              <li>Grafisk produktion og visuel kommunikation i praksis</li>
+            </ul>
+          </div>
+        </li>
+        <li class="cv-row reveal">
+          <button class="cv-toggle" aria-expanded="false" data-cursor="Åbn">
+            <span class="cv-year">2018–2022</span>
+            <span class="cv-main">
+              <strong>Servicemedarbejder</strong>
+              <span>Kundeservice, ordrer og ansvar i butik.</span>
+            </span>
+            <span class="cv-place">Cafe Perlen · Galsgaard Bageri</span>
+            <span class="cv-plus" aria-hidden="true"></span>
+          </button>
+          <div class="cv-more" hidden>
+            <ul>
+              <li>Cafe Perlen (2019–2022): madlavning, åbning og lukning, kundeservice og ansvar for ungarbejdere. Fik stor ros for at være pligtopfyldende og mødestabil.</li>
+              <li>Galsgaard Bageri (2018–2019): kundeservice og rådgivning, pakning af ordrer og lukning af butik.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="cv-sub reveal">Uddannelse</h3>
+      <ol class="cv-list">
+        <li class="cv-row reveal">
+          <button class="cv-toggle" aria-expanded="false" data-cursor="Åbn">
+            <span class="cv-year">2021–2025</span>
+            <span class="cv-main">
+              <strong>Mediegrafiker (EUD)</strong>
+              <span>Erhvervsuddannelse med speciale i grafisk produktion og kommunikation.</span>
+            </span>
+            <span class="cv-place">Herningsholm Erhvervsskole</span>
+            <span class="cv-plus" aria-hidden="true"></span>
+          </button>
+          <div class="cv-more" hidden>
+            <p>Grafisk design og visuel kommunikation til både print og digitale medier: layout, typografi, billedbehandling, branding, web og produktionsklargøring – fra idé og koncept til færdigt produkt.</p>
+          </div>
+        </li>
+        <li class="cv-row reveal">
+          <button class="cv-toggle" aria-expanded="false" data-cursor="Åbn">
+            <span class="cv-year">2016–2019</span>
+            <span class="cv-main">
+              <strong>HF</strong>
+              <span>Højere Forberedelseseksamen.</span>
+            </span>
+            <span class="cv-place">Holstebro Gymnasium</span>
+            <span class="cv-plus" aria-hidden="true"></span>
+          </button>
+          <div class="cv-more" hidden>
+            <p>En bred gymnasial baggrund – især skriftlig og mundtlig formidling, analyse og informationssøgning, og at arbejde selvstændigt og struktureret med større opgaver.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 03 KOMPETENCER ============ -->
+  <section class="section skills" id="kompetencer" data-nav-id="kompetencer" data-bg="#ffffff" data-fg="#0b0b0b">
+    <div class="wrap">
+      <div class="section-label reveal"><span>04 / Kvalifikationer</span></div>
+      <div class="skills-head">
+        <h2 class="display split">
+          <span class="ln"><span>Det kan</span></span>
+          <span class="ln"><span>jeg bidrage</span></span>
+          <span class="ln"><span>med.</span></span>
+        </h2>
+        <p class="lead reveal">En blanding af kreativt overblik, teknisk forståelse og erfaring med den daglige grafiske produktion.</p>
+      </div>
+
+      <ul class="skill-grid">
+        <li class="skill reveal"><i>01</i><div><h3>Webshop &amp; CMS</h3><p>Vedligeholdelse af webshop og hjemmeside, oprettelse af varer i CMS og grafisk indhold.</p></div></li>
+        <li class="skill reveal"><i>02</i><div><h3>Produktdata &amp; PIM</h3><p>Håndtering af produktdata og erfaring med PIM.</p></div></li>
+        <li class="skill reveal"><i>03</i><div><h3>Nyhedsmails</h3><p>Har stået for virksomhedens nyhedsmails.</p></div></li>
+        <li class="skill reveal"><i>04</i><div><h3>Årshjul &amp; sociale medier</h3><p>Stod for årshjulet og planlægning af content til sociale medier.</p></div></li>
+        <li class="skill reveal"><i>05</i><div><h3>Arbejdstøjsbranchen</h3><p>Kendskab til <span class="tip"><button type="button" class="tip-btn" aria-expanded="false" data-cursor="Se">standarder og mærkning<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h6.5l5.5 5.5-6.5 6.5L2 8.5z"/><circle cx="5.5" cy="5.5" r="1.2"/></svg></button><span class="tip-pop" hidden></span></span> på arbejds- og regntøj.</p></div></li>
+        <li class="skill reveal"><i>06</i><div><h3>Grafisk design &amp; DTP</h3><p>Layout, typografi, kataloger, brochurer, produktark og trykklargøring.</p></div></li>
+        <li class="skill reveal"><i>07</i><div><h3>Fotografering &amp; billedbehandling</h3><p>Produktfotografering, fritlægning, retouchering og farvekorrektion.</p></div></li>
+        <li class="skill reveal"><i>08</i><div><h3>Adobe Creative Cloud</h3><p>InDesign, Photoshop, Illustrator, Adobe XD og After Effects.</p></div></li>
+      </ul>
+
+    </div>
+
+    <div class="marquee" aria-label="Programmer: InDesign, Photoshop, Illustrator, Adobe XD, After Effects, Shopify, Wordpress">
+      <div class="marquee-track" aria-hidden="true">
+        <span>InDesign</span><span>Photoshop</span><span>Illustrator</span><span>Adobe XD</span><span>After Effects</span><span>Shopify</span><span>Wordpress</span>
+        <span>InDesign</span><span>Photoshop</span><span>Illustrator</span><span>Adobe XD</span><span>After Effects</span><span>Shopify</span><span>Wordpress</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 PROJEKTOVERSIGT ============ -->
+  <section class="section work-index" id="projekter" data-nav-id="projekter" data-bg="#ffffff" data-fg="#0b0b0b">
+    <div class="wrap">
+      <div class="section-label reveal"><span>05 / Udvalgt arbejde</span></div>
+      <h2 class="display split">
+        <span class="ln"><span>Udvalgte</span></span>
+        <span class="ln"><span>projekter.</span></span>
+      </h2>
+
+      <ol class="index-list">
+        <li class="reveal"><a href="#woody" data-preview="billeder/woody-web.jpg" data-cursor="Se"><i>01</i><strong>Woody Outdoor</strong><span>Web / Katalog / E-commerce / Fotografering</span></a></li>
+        <li class="reveal"><a href="#plakat" data-preview="billeder/plakat-vaeg.jpg" data-cursor="Se"><i>02</i><strong>Plakat koncept</strong><span>Plakat serie / Visuel retning</span></a></li>
+        <li class="reveal"><a href="#plejlig" data-preview="billeder/plejlig-miljo.jpg" data-cursor="Se"><i>03</i><strong>Plejlig. (koncept)</strong><span>Brandidentitet / Emballagedesign</span></a></li>
+        <li class="reveal"><a href="#bygtil" data-preview="billeder/bygtil-laptop.jpg" data-cursor="Se"><i>04</i><strong>Byg-til</strong><span>Brandidentitet / Logo / Webdesign</span></a></li>
+        <li class="reveal"><a href="#illustrationer" data-preview="billeder/illu-mand.jpg" data-cursor="Se"><i>05</i><strong>Illustrationer</strong><span>Fritidsprojekter</span></a></li>
+      </ol>
+    </div>
+    <div class="preview" aria-hidden="true"><img alt=""></div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============
+       Alle projekter følger samme skabelon:
+       1) Intro  2) Hovedbillede  3) Prøv selv  4) Detaljer
+       Listen til venstre følger med gennem alle fem projekter. -->
+  <div class="portfolio">
+    <aside class="p-rail" aria-label="Projekter">
+      <div class="p-rail-in">
+        <p class="eyebrow">Udvalgt arbejde</p>
+        <ol>
+          <li style="--accent:#f2581f"><a href="#woody" data-p="woody"><i>01</i>Woody Outdoor</a></li>
+          <li style="--accent:#8b6a4f"><a href="#plakat" data-p="plakat"><i>02</i>Plakat serie</a></li>
+          <li style="--accent:#9abf8b"><a href="#plejlig" data-p="plejlig"><i>03</i>Plejlig.</a></li>
+          <li style="--accent:#79c043"><a href="#bygtil" data-p="bygtil"><i>04</i>Byg-til</a></li>
+          <li style="--accent:#eb6767"><a href="#illustrationer" data-p="illustrationer"><i>05</i>Illustrationer</a></li>
+        </ol>
+      </div>
+    </aside>
+
+    <div class="p-main">
+
+      <!-- ============ 01 WOODY ============ -->
+      <article class="project" id="woody" data-nav-id="projekter" data-bg="#ffffff" data-fg="#0b0b0b" style="--accent:#f2581f">
+        <div class="project-meta reveal"><span>01 / Woody Outdoor</span><span>Web · Katalog · E-commerce · Fotografering</span></div>
+        <div class="project-head">
+          <h2 class="display split">
+            <span class="ln"><span>Et løfte</span></span>
+            <span class="ln"><span>om ydelse.</span></span>
+          </h2>
+          <div class="project-intro">
+            <ul class="tags reveal"><li>Brand design</li><li>Shopify</li><li>Sociale medier</li><li>Fotografering</li></ul>
+            <p class="reveal">I projektet byggede jeg WOODYs brandidentitet op og skabte et sammenhængende visuelt udtryk på tværs af webshop, produktkatalog og sociale medier. Webshoppen blev opbygget i Shopify, og min rolle omfattede layout, billedbehandling, produktpræsentation, fotografering af miljøbilleder samt tilpasning af designet til både desktop og mobil.</p>
+          </div>
+        </div>
+
+        <figure class="p-key" data-window>
+          <img src="billeder/bjerg-1.jpg" alt="Snowboarder i WOODY-tøj carver ned ad pisten" width="1800" height="989" loading="lazy">
+        </figure>
+
+        <div class="p-try">
+          <div class="p-try-text">
+            <p class="p-pill">Prøv selv</p>
+            <h3>Ét udtryk – tre kanaler.</h3>
+            <p><span class="if-scrub">Scroll – eller klik – og skift</span><span class="if-tap">Tryk og skift</span> mellem webshop, katalog og sociale medier.</p>
+            <div class="p-tabs" role="tablist" aria-label="Woody kanaler">
+              <button role="tab" aria-selected="true" data-key="web" data-cursor="Vælg"><i>01</i><span>Webshop</span></button>
+              <button role="tab" aria-selected="false" data-key="katalog" data-cursor="Vælg"><i>02</i><span>Katalog</span></button>
+              <button role="tab" aria-selected="false" data-key="some" data-cursor="Vælg"><i>03</i><span>Sociale medier</span></button>
+            </div>
+          </div>
+          <div class="p-try-stage">
+            <div class="p-panel w-web is-active" data-key="web">
+              <img class="w-laptop" src="billeder/woody-laptop.webp" alt="WOODY webshop på laptop: Skitøj i høj kvalitet" width="1096" height="748" loading="lazy">
+              <img class="w-mobil" src="billeder/woody-mobil.webp" alt="WOODY webshop på mobil: skijakker og skianorakker" width="373" height="710" loading="lazy">
+            </div>
+            <div class="p-panel w-katalog" data-key="katalog">
+              <img src="billeder/woody-katalog.webp" alt="WOODY produktkatalog: forsider og opslag" width="1800" height="1024" loading="lazy">
+            </div>
+            <div class="p-panel w-some" data-key="some">
+              <img class="w-plakater" src="billeder/woody-plakater.webp" alt="WOODY kampagneplakater: Introducing og Gratis skibriller" width="1200" height="864" loading="lazy">
+              <img class="w-insta" src="billeder/woody-insta.webp" alt="WOODY Instagram-opslag: Sidste chance 40 %" width="600" height="1057" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <div class="p-details">
+          <p class="p-label reveal">Detaljer</p>
+          <div class="p-grid" style="--cols:2; --ratio:4/5">
+            <figure class="reveal"><img src="billeder/bjerg-2.jpg" alt="Nærbillede af WOODY-jakke med hjelm og blå skibriller" width="900" height="1350" loading="lazy"><figcaption><i>01</i>Miljøfotografering</figcaption></figure>
+            <figure class="reveal"><img src="billeder/bjerg-3.jpg" alt="WOODY-anorak foran sneklædte bjerge og blå himmel" width="900" height="1350" loading="lazy"><figcaption><i>02</i>Woody på bjerget</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ 02 PLAKAT ============ -->
+      <article class="project" id="plakat" data-nav-id="projekter" data-bg="#ebe4d8" data-fg="#1b1714" style="--accent:#8b6a4f">
+        <div class="project-meta reveal"><span>02 / Ferm Living – koncept</span><span>Plakat serie · Visuel retning</span></div>
+        <div class="project-head">
+          <h2 class="display split">
+            <span class="ln"><span>Plakat serie.</span></span>
+            <span class="ln light"><span>(Et studie i form,</span></span>
+            <span class="ln light"><span>lys og tekstur)</span></span>
+          </h2>
+          <div class="project-intro">
+            <ul class="tags reveal"><li>InDesign</li><li>Photoshop</li></ul>
+            <p class="reveal">Et selvinitieret konceptprojekt, hvor jeg udviklede en plakatserie for Ferm Living med fokus på form, lys og tekstur. Serien kombinerer brandets skandinaviske univers med udvalgte produktbilleder, billedbehandling og et enkelt typografisk udtryk. Min rolle omfattede idéudvikling, visuel retning, layout og færdiggørelse i Photoshop.</p>
+          </div>
+        </div>
+
+        <figure class="p-key" data-window>
+          <img src="billeder/plakat-vaeg.jpg" alt="De tre plakater i rammer på en væg over en træbænk" width="1800" height="1312" loading="lazy">
+        </figure>
+
+        <div class="p-try">
+          <div class="p-try-text">
+            <p class="p-pill">Prøv selv</p>
+            <h3>Vælg et studie.</h3>
+            <p><span class="if-scrub">Scroll gennem</span><span class="if-tap">Tryk dig gennem</span> de tre studier. Hver plakat har sin egen stemning – hold øje med "lys".</p>
+            <div class="p-tabs" role="tablist" aria-label="Plakater">
+              <button role="tab" aria-selected="true" data-key="form" data-bg="#ebe4d8" data-fg="#1b1714" data-cursor="Vælg"><i>01</i><span class="serif">A study in form</span></button>
+              <button role="tab" aria-selected="false" data-key="light" data-bg="#15110f" data-fg="#efe7da" data-cursor="Sluk"><i>02</i><span class="serif">A study in light</span></button>
+              <button role="tab" aria-selected="false" data-key="texture" data-bg="#d9d0c2" data-fg="#1b1714" data-cursor="Vælg"><i>03</i><span class="serif">A study in texture</span></button>
+            </div>
+          </div>
+          <div class="p-try-stage">
+            <div class="p-panel pl-poster is-active" data-key="form"><img src="billeder/plakat-form.jpg" alt="Plakat: A study in form – 01 / Chair" width="1200" height="1680" loading="lazy"></div>
+            <div class="p-panel pl-poster" data-key="light"><img src="billeder/plakat-light.jpg" alt="Plakat: A study in light – 02 / Lamp" width="1200" height="1680" loading="lazy"></div>
+            <div class="p-panel pl-poster" data-key="texture"><img src="billeder/plakat-texture.jpg" alt="Plakat: A study in texture – 03 / Vase" width="1071" height="1500" loading="lazy"></div>
+          </div>
+        </div>
+
+        <div class="p-details">
+          <p class="p-label reveal">Detaljer</p>
+          <div class="p-grid bento prints">
+            <figure class="reveal"><div class="frame"><div class="crop"><img src="billeder/plakat-detalje-vase.jpg" style="object-position: 82% 50%" alt="Udsnit af plakaten med den porøse vase" width="1416" height="937" loading="lazy"></div></div><figcaption><i>01</i>Tekstur <span>03 / Vase</span></figcaption></figure>
+            <figure class="reveal"><div class="frame"><div class="crop"><img src="billeder/plakat-detalje-stol.jpg" alt="Udsnit af plakaten med den sorte stol" width="826" height="576" loading="lazy"></div></div><figcaption><i>02</i>Form <span>01 / Chair</span></figcaption></figure>
+            <figure class="reveal"><div class="frame"><div class="crop"><img src="billeder/plakat-detalje-typo.jpg" style="object-position: 0 50%" alt="Udsnit af typografien: A study in form" width="1100" height="577" loading="lazy"></div></div><figcaption><i>03</i>Typografi <span>Serif + sans</span></figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ 03 PLEJLIG ============ -->
+      <article class="project" id="plejlig" data-nav-id="projekter" data-bg="#003a29" data-fg="#eef2e6" style="--accent:#9abf8b">
+        <div class="project-meta reveal"><span>03 / Plejlig – koncept</span><span>Brandidentitet · Emballagedesign</span></div>
+        <div class="project-head">
+          <h2 class="display split">
+            <span class="ln"><span>Plejlig.</span></span>
+          </h2>
+          <div class="project-intro">
+            <ul class="tags reveal"><li>InDesign</li><li>Photoshop</li><li>Illustrator</li></ul>
+            <p class="reveal">Et selvinitieret konceptprojekt, hvor jeg udviklede en visuel identitet og emballageserie til Plejlig – et fiktivt brand med fokus på naturlige og desinficerende plejeprodukter. Projektet omfattede research, idéudvikling, logo, farvepalette og emballagedesign. Min rolle dækkede hele processen fra de første skitser til færdige produktvisualiseringer.</p>
+          </div>
+        </div>
+
+        <div class="p-key p-key-free" data-window>
+          <div class="pack" role="img" aria-label="Plejlig emballageserie: håndsæbe, håndgel, sæbebar og servietter">
+            <img class="pk pk-blade" src="billeder/plejlig-blade.webp" alt="" width="900" height="563" loading="lazy" data-depth="0.34">
+            <img class="pk pk-tube" src="billeder/plejlig-tube.webp" alt="" width="700" height="932" loading="lazy" data-depth="0.14">
+            <img class="pk pk-saebe" src="billeder/plejlig-saebe.webp" alt="" width="700" height="609" loading="lazy" data-depth="0.22">
+            <img class="pk pk-servietter" src="billeder/plejlig-servietter.webp" alt="" width="760" height="516" loading="lazy" data-depth="0.18">
+            <img class="pk pk-flaske" src="billeder/plejlig-flaske.webp" alt="" width="589" height="1158" loading="lazy" data-depth="0.06">
+          </div>
+        </div>
+
+        <div class="p-try">
+          <div class="p-try-text">
+            <p class="p-pill">Prøv selv</p>
+            <h3>Farvepaletten.</h3>
+            <p><span class="if-scrub">Scroll – eller klik – gennem</span><span class="if-tap">Tryk på en farve i</span> paletten og se brandet skifte farve.</p>
+            <div class="p-tabs p-swatches" role="group" aria-label="Plejlig farver">
+              <button class="swatch" aria-pressed="true" style="--c:#003a29" data-key="c1" data-bg="#003a29" data-fg="#eef2e6" data-cursor="Prøv"><span>#003A29</span></button>
+              <button class="swatch" aria-pressed="false" style="--c:#9abf8b" data-key="c2" data-bg="#9abf8b" data-fg="#00301f" data-cursor="Prøv"><span>#9ABF8B</span></button>
+              <button class="swatch" aria-pressed="false" style="--c:#c8b172" data-key="c3" data-bg="#c8b172" data-fg="#00301f" data-cursor="Prøv"><span>#C8B172</span></button>
+              <button class="swatch" aria-pressed="false" style="--c:#d29475" data-key="c4" data-bg="#d29475" data-fg="#00301f" data-cursor="Prøv"><span>#D29475</span></button>
+            </div>
+          </div>
+          <div class="p-try-stage">
+            <div class="p-panel pj-tile is-active" data-key="c1"><img src="billeder/plejlig-farve-1-moerkegroen.jpg" alt="Plejlig logo i hvid på mørkegrøn baggrund med penselstrøg" width="1000" height="447" loading="lazy"></div>
+            <div class="p-panel pj-tile" data-key="c2"><img src="billeder/plejlig-farve-2-salvie.jpg" alt="Plejlig logo på salviegrøn baggrund med penselstrøg" width="1000" height="447" loading="lazy"></div>
+            <div class="p-panel pj-tile" data-key="c3"><img src="billeder/plejlig-farve-3-sennep.jpg" alt="Plejlig logo på sennepsgul baggrund med penselstrøg" width="1000" height="447" loading="lazy"></div>
+            <div class="p-panel pj-tile" data-key="c4"><img src="billeder/plejlig-farve-4-terrakotta.jpg" alt="Plejlig logo på terrakotta baggrund med penselstrøg" width="1000" height="447" loading="lazy"></div>
+          </div>
+        </div>
+
+        <div class="p-details">
+          <p class="p-label reveal">Detaljer</p>
+          <div class="p-grid" style="--cols:2; --ratio:3/2">
+            <figure class="reveal paper"><img src="billeder/plejlig-mindmap.jpg" alt="Håndtegnet mindmap med ord som renlighed, naturlig, parfumefri og nordisk" width="1100" height="563" loading="lazy"><figcaption><i>01</i>Idé – mindmap</figcaption></figure>
+            <figure class="reveal paper"><img src="billeder/plejlig-logo.jpg" alt="Plejlig logo med ordene Pleje og Naturlig" width="1100" height="468" loading="lazy"><figcaption><i>02</i>Logo – Pleje + Naturlig</figcaption></figure>
+            <figure class="reveal"><img src="billeder/plejlig-miljo-flaske.jpg" alt="Plejlig håndsæbe ved en håndvask" width="1100" height="733" loading="lazy"><figcaption><i>03</i>Produktvisualisering</figcaption></figure>
+            <figure class="reveal"><img src="billeder/plejlig-miljo-saebe.jpg" alt="Plejlig sæbebar i en sæbeskål" width="1100" height="728" loading="lazy"><figcaption><i>04</i>Produktvisualisering</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ 04 BYG-TIL ============ -->
+      <article class="project" id="bygtil" data-nav-id="projekter" data-bg="#eef5e8" data-fg="#111411" style="--accent:#5fa52c">
+        <div class="project-meta reveal"><span>04 / Byg-til – kundeprojekt</span><span>Brandidentitet · Logo · Webdesign</span></div>
+        <div class="project-head">
+          <h2 class="display split">
+            <span class="ln"><span>BYG-TIL</span></span>
+            <span class="ln"><span>byggetilladelser.</span></span>
+          </h2>
+          <div class="project-intro">
+            <ul class="tags reveal"><li>Adobe XD</li><li>WordPress</li><li>Illustrator</li></ul>
+            <p class="reveal">For BYG-TIL udviklede jeg hele brandet fra bunden – fra navn, logo og visuel identitet til design af hjemmesiden. Fokus var at skabe et troværdigt og overskueligt univers, der gør virksomhedens ydelser inden for byggetilladelser, lovliggørelse og LCA-beregninger lette at forstå. Min rolle omfattede hele processen fra idé og visuel retning til informationsstruktur og færdigt webdesign til desktop og mobil.</p>
+          </div>
+        </div>
+
+        <figure class="p-key" data-window>
+          <img src="billeder/bygtil-laptop.jpg" alt="BYG-TIL hjemmeside vist på en laptop ved siden af tegninger" width="1800" height="915" loading="lazy">
+        </figure>
+
+        <div class="p-try">
+          <div class="p-try-text">
+            <p class="p-pill">Prøv selv</p>
+            <h3>Rul gennem forsiden.</h3>
+            <p><span class="if-scrub">Scroll</span><span class="if-tap">Tryk på browseren</span> og se hele forsiden, jeg designede, rulle forbi.</p>
+          </div>
+          <div class="p-try-stage">
+            <figure class="browser">
+              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>BYG-TIL · forside</span></div>
+              <button type="button" class="browser-view" aria-label="Rul gennem BYG-TIL forsiden" data-cursor="Rul">
+                <img src="billeder/bygtil-forside.jpg" alt="Hele BYG-TIL forsiden: hero, ydelser, om os, cases og ofte stillede spørgsmål" width="1100" height="2542" loading="lazy">
+              </button>
+            </figure>
+          </div>
+        </div>
+
+        <div class="p-details">
+          <p class="p-label reveal">Detaljer</p>
+          <div class="p-grid" style="--cols:2">
+            <figure class="reveal span-2 natural"><img src="billeder/bygtil-skitser.webp" alt="Skitser til navn og logo på ternet papir" width="1600" height="625" loading="lazy"><figcaption><i>01</i>Skitser til navn og logo</figcaption></figure>
+            <figure class="span-2 natural wipe-fig"><div class="wipe" data-wipe><img src="billeder/bygtil-logo.webp" alt="BYG-TIL logo: konstruktion, sort version og grøn version" width="1600" height="219" loading="lazy"></div><figcaption><i>02</i>Det færdige logo</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ 05 ILLUSTRATIONER ============ -->
+      <article class="project" id="illustrationer" data-nav-id="projekter" data-bg="#f4f4f2" data-fg="#0b0b0b" style="--accent:#eb6767">
+        <div class="project-meta reveal"><span>05 / Personligt arbejde</span><span>Illustration · Fritidsprojekter</span></div>
+        <div class="project-head">
+          <h2 class="display split">
+            <span class="ln"><span>Illustrationer.</span></span>
+            <span class="ln"><span>Bare fordi.</span></span>
+          </h2>
+          <div class="project-intro">
+            <ul class="tags reveal"><li>Illustrator</li></ul>
+            <p class="reveal">Et udvalg af illustrationer, jeg har lavet i min fritid. Uden kundebrief eller fast visuel ramme – bare plads til at tegne og prøve forskellige udtryk af.</p>
+          </div>
+        </div>
+
+        <div class="p-key p-key-free" data-window>
+          <ul class="cats" aria-label="Katte-illustrationer – peg på en kat">
+            <li class="cat" data-bg="#d6d223" data-fg="#0b0b0b" data-cursor="Miav" style="--c:#d6d223"><img src="billeder/kat-1.webp" alt="Illustration af en stribet kat" width="800" height="672" loading="lazy"></li>
+            <li class="cat" data-bg="#454a9d" data-fg="#f4f4f2" data-cursor="Miav" style="--c:#454a9d"><img src="billeder/kat-2.webp" alt="Illustration af en hårløs kat" width="542" height="979" loading="lazy"></li>
+            <li class="cat" data-bg="#eb6767" data-fg="#0b0b0b" data-cursor="Miav" style="--c:#eb6767"><img src="billeder/kat-3.webp" alt="Illustration af en sort og hvid kat" width="564" height="956" loading="lazy"></li>
+            <li class="cat" data-bg="#68ba45" data-fg="#0b0b0b" data-cursor="Miav" style="--c:#68ba45"><img src="billeder/kat-4.webp" alt="Illustration af en siameserkat" width="800" height="681" loading="lazy"></li>
+          </ul>
+        </div>
+
+        <div class="p-try">
+          <div class="p-try-text">
+            <p class="p-pill">Prøv selv</p>
+            <h3>Kig nærmere.</h3>
+            <p><span class="if-scrub">Scroll, og luppen viser dig rundt i vektorarbejdet – eller før selv musen hen over portrættet.</span><span class="if-tap">Før fingeren hen over portrættet og se detaljerne i vektorarbejdet.</span></p>
+          </div>
+          <div class="p-try-stage">
+            <div class="loupe-wrap" data-cursor="Zoom">
+              <img src="billeder/illu-mand.jpg" alt="Vektorillustration af en gråhåret mand der snerrer" width="1400" height="1983" loading="lazy">
+              <div class="loupe" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- ============ 05 KONTAKT ============ -->
+  <section class="section kontakt" id="kontakt" data-nav-id="kontakt" data-bg="#0b0b0b" data-fg="#f4f4f2">
+    <div class="wrap">
+      <div class="section-label line reveal"><span>Tak fordi du kiggede med</span></div>
+      <div class="kontakt-grid">
+        <h2 class="display huge split">
+          <span class="ln"><span>Lad os</span></span>
+          <span class="ln"><span>tales ved.</span></span>
+        </h2>
+        <div class="kontakt-info">
+          <p class="reveal">Jeg søger lige nu mit næste job. Hvis min profil kunne være relevant for jer, er I meget velkomne til at kontakte mig.</p>
+          <div class="reveal card">
+            <strong>Belinda Kristensen</strong>
+            <em>Grafisk designer · Mediegrafiker</em>
+            <a class="big-link" href="mailto:belindakristensen@hotmail.com" data-cursor="Skriv">belindakristensen@hotmail.com</a>
+            <a class="big-link" href="tel:+4524488777" data-cursor="Ring">+45 24 48 87 77</a>
+            <button class="copy" data-copy="belindakristensen@hotmail.com" data-cursor="Kopiér">Kopiér mail</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer wrap">
+      <span>Belinda Kristensen</span>
+      <span class="ai-note">Siden er designet og bygget i samarbejde med AI. Arbejdet og ordene er mine egne.</span>
+      <a href="https://www.behance.net/gallery/255524689/Belinda-Kristensen-Portfolio" target="_blank" rel="noopener" data-cursor="Behance">Portfolio 2026 ↗</a>
+    </footer>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
