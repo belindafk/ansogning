@@ -258,6 +258,7 @@
     menuBtn.setAttribute('aria-expanded', 'false');
     menuBtn.firstElementChild.textContent = 'Menu';
     document.body.style.overflow = '';
+    root.classList.remove('menu-open');
   }
   menuBtn.addEventListener('click', function () {
     var open = mobile.hidden;
@@ -265,6 +266,7 @@
     menuBtn.setAttribute('aria-expanded', String(open));
     menuBtn.firstElementChild.textContent = open ? 'Luk' : 'Menu';
     document.body.style.overflow = open ? 'hidden' : '';
+    root.classList.toggle('menu-open', open);
   });
   $$('a', mobile).forEach(function (a) { a.addEventListener('click', closeMenu); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !mobile.hidden) { closeMenu(); menuBtn.focus(); } });
@@ -332,7 +334,7 @@
     };
     lw.addEventListener('pointermove', moveLoupe);
     lw.addEventListener('pointerdown', moveLoupe);
-    var leave = function () { loupeHover = false; if (!root.classList.contains('scrub-on')) loupe.classList.remove('on'); };
+    var leave = function () { loupeHover = false; loupe.classList.remove('on'); };
     lw.addEventListener('pointerleave', leave);
     lw.addEventListener('pointercancel', leave);
     // Rundtur i ansigtet, styret af scroll: hår → venstre øje → højre øje → tænder → skæg
@@ -397,13 +399,16 @@
     barWrap.setAttribute('aria-hidden', 'true');
     barWrap.innerHTML = '<span></span>';
     text.appendChild(barWrap);
-    var kind = box._btns && box._btns.length ? 'tabs' : ($('.browser-view', box) ? 'browser' : ($('.loupe-wrap', box) ? 'loupe' : 'none'));
+    var kind = box._btns && box._btns.length ? 'tabs' : ($('.browser-view', box) ? 'browser' : 'none');
+    // Farvepaletten og luppen styres kun med klik/mus – blokken låses ikke fast ved scroll
+    if ($('.p-swatches', box)) kind = 'none';
+    if (kind === 'none') box.classList.add('no-scrub');
     var steps = kind === 'tabs' ? box._btns.length : 3;
     box.style.setProperty('--steps', steps);
     var s = { box: box, kind: kind, steps: steps, bar: barWrap.firstChild, last: -1 };
     // klik på et trin = scroll hen til trinnet
     box._goStep = function (i) {
-      if (!scrubOn) return;
+      if (!scrubOn || kind === 'none') return;
       var top = box.getBoundingClientRect().top + window.scrollY;
       var range = box.offsetHeight - window.innerHeight;
       s.last = i;
@@ -491,7 +496,7 @@
     // Logo "tegnes" frem fra venstre
     wipes.forEach(function (w) {
       var r = w.getBoundingClientRect();
-      var p = clamp((vh - r.top) / (vh * 0.55), 0, 1);
+      var p = clamp((vh - r.top) / (vh * 0.22), 0, 1);
       w.style.setProperty('--wipe', p.toFixed(3));
     });
 
@@ -535,6 +540,25 @@
   }
 
   onScroll();
+
+  /* ---------- Plejlig: blyanten tegner mindmappen ---------- */
+  $$('[data-idea]').forEach(function (idea) {
+    var anims = $$('.mm-anim', idea);
+    var finish = function () { idea.classList.add('done'); };
+    if (reduce || !('IntersectionObserver' in window) || !anims.length || typeof anims[0].beginElement !== 'function') { finish(); return; }
+    var started = false;
+    var ideaIo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting || started) return;
+        started = true;
+        ideaIo.disconnect();
+        idea.classList.add('drawing');
+        anims.forEach(function (a) { try { a.beginElement(); } catch (e) { finish(); } });
+        setTimeout(finish, 2000);
+      });
+    }, { threshold: 0.4 });
+    ideaIo.observe(idea);
+  });
 
   /* ---------- Knap: animationer til/fra (huskes i browseren) ---------- */
   $$('.motion-toggle').forEach(function (b) {

@@ -12,7 +12,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,400&family=Bodoni+Moda:opsz,wght@6..96,400&family=Caveat:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <!-- ?v= tvinger browsere til at hente den nyeste udgave. Hæv tallet, når du uploader ændringer. -->
+  <link rel="stylesheet" href="style.css?v=12">
   <script>
     (function () {
       var h = document.documentElement;
@@ -532,7 +533,7 @@
           <div class="p-try-text">
             <p class="p-pill">Prøv selv</p>
             <h3>Farvepaletten.</h3>
-            <p><span class="if-scrub">Scroll – eller klik – gennem</span><span class="if-tap">Tryk på en farve i</span> paletten og se brandet skifte farve.</p>
+            <p><span class="if-scrub">Klik</span><span class="if-tap">Tryk</span> på en farve i paletten og se brandet skifte farve.</p>
             <div class="p-tabs p-swatches" role="group" aria-label="Plejlig farver">
               <button class="swatch" aria-pressed="true" style="--c:#003a29" data-key="c1" data-bg="#003a29" data-fg="#eef2e6" data-cursor="Prøv"><span>#003A29</span></button>
               <button class="swatch" aria-pressed="false" style="--c:#9abf8b" data-key="c2" data-bg="#9abf8b" data-fg="#00301f" data-cursor="Prøv"><span>#9ABF8B</span></button>
@@ -550,9 +551,36 @@
 
         <div class="p-details">
           <p class="p-label reveal">Detaljer</p>
+          <!-- Fra idé til logo: blyanten tegner mindmappen, derefter kommer logoet -->
+          <div class="idea" data-idea>
+            <figure class="idea-map">
+              <svg class="idea-svg" viewBox="0 0 1183 657" role="img" aria-label="Håndtegnet mindmap med ord som håndsprit, renlighed, naturlig, parfumefri og nordisk">
+                <defs>
+                  <mask id="mmMask" maskUnits="userSpaceOnUse" x="-100" y="-100" width="1383" height="857">
+                    <path class="mm-trace" pathLength="1" fill="none" stroke="#fff" stroke-width="175" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1" stroke-dashoffset="1"
+                      d="M515 367 L398 182 L296 63 L73 45 L114 133 L296 63 L492 87 L711 87 L1020 97 L1061 209 L1040 296 L874 189 L719 237 L785 359 L938 426 L1040 515 L755 495 L714 587 L510 620 L535 525 L291 500 L143 408 L112 337 L199 270 L296 347 L515 367">
+                      <animate class="mm-anim" attributeName="stroke-dashoffset" from="1" to="0" dur="2s" begin="indefinite" fill="freeze"/>
+                    </path>
+                  </mask>
+                </defs>
+                <image class="mm-full" href="billeder/plejlig-mindmap.webp" width="1183" height="657"/>
+                <image class="mm-drawn" href="billeder/plejlig-mindmap.webp" width="1183" height="657" mask="url(#mmMask)"/>
+                <g class="mm-pencil">
+                  <image href="billeder/plejlig-blyant.webp" x="-599" y="-1" width="600" height="374"/>
+                  <animateMotion class="mm-anim" dur="2s" begin="indefinite" fill="freeze"
+                    path="M515 367 L398 182 L296 63 L73 45 L114 133 L296 63 L492 87 L711 87 L1020 97 L1061 209 L1040 296 L874 189 L719 237 L785 359 L938 426 L1040 515 L755 495 L714 587 L510 620 L535 525 L291 500 L143 408 L112 337 L199 270 L296 347 L515 367"/>
+                </g>
+              </svg>
+              <figcaption><i>01</i>Idé – mindmap</figcaption>
+            </figure>
+            <div class="idea-arrow" aria-hidden="true"><svg viewBox="0 0 120 40"><path d="M4 20 C 40 4, 70 36, 112 20 M100 10 L112 20 L100 30"/></svg></div>
+            <figure class="idea-logo">
+              <img src="billeder/plejlig-logo.webp" alt="Plejlig logo med ordene Pleje og Naturlig" width="1133" height="452" loading="lazy">
+              <figcaption><i>02</i>Logo – Pleje + Naturlig</figcaption>
+            </figure>
+          </div>
+
           <div class="p-grid" style="--cols:2; --ratio:3/2">
-            <figure class="reveal paper"><img src="billeder/plejlig-mindmap.jpg" alt="Håndtegnet mindmap med ord som renlighed, naturlig, parfumefri og nordisk" width="1100" height="563" loading="lazy"><figcaption><i>01</i>Idé – mindmap</figcaption></figure>
-            <figure class="reveal paper"><img src="billeder/plejlig-logo.jpg" alt="Plejlig logo med ordene Pleje og Naturlig" width="1100" height="468" loading="lazy"><figcaption><i>02</i>Logo – Pleje + Naturlig</figcaption></figure>
             <figure class="reveal"><img src="billeder/plejlig-miljo-flaske.jpg" alt="Plejlig håndsæbe ved en håndvask" width="1100" height="733" loading="lazy"><figcaption><i>03</i>Produktvisualisering</figcaption></figure>
             <figure class="reveal"><img src="billeder/plejlig-miljo-saebe.jpg" alt="Plejlig sæbebar i en sæbeskål" width="1100" height="728" loading="lazy"><figcaption><i>04</i>Produktvisualisering</figcaption></figure>
           </div>
@@ -573,15 +601,18 @@
           </div>
         </div>
 
-        <figure class="p-key" data-window>
-          <img src="billeder/bygtil-laptop.jpg" alt="BYG-TIL hjemmeside vist på en laptop ved siden af tegninger" width="1800" height="915" loading="lazy">
+        <figure class="p-key p-key-free p-device" data-window>
+          <div class="device-stage">
+            <img class="device-laptop" src="billeder/bygtil-laptop.webp" alt="BYG-TIL forsiden vist på en laptop: Mangler du en byggetilladelse?" width="1700" height="1119" loading="lazy">
+            <img class="device-card" src="billeder/bygtil-visitkort.webp" alt="BYG-TIL visitkort med logo" width="900" height="607" loading="lazy">
+          </div>
         </figure>
 
         <div class="p-try">
           <div class="p-try-text">
             <p class="p-pill">Prøv selv</p>
             <h3>Rul gennem forsiden.</h3>
-            <p><span class="if-scrub">Scroll</span><span class="if-tap">Tryk på browseren</span> og se hele forsiden, jeg designede, rulle forbi.</p>
+            <p><span class="if-scrub">Scroll ned</span><span class="if-tap">Tryk på browseren</span>, og se hele forsiden, jeg har designet til BYG-TIL.</p>
           </div>
           <div class="p-try-stage">
             <figure class="browser">
@@ -629,7 +660,7 @@
           <div class="p-try-text">
             <p class="p-pill">Prøv selv</p>
             <h3>Kig nærmere.</h3>
-            <p><span class="if-scrub">Scroll, og luppen viser dig rundt i vektorarbejdet – eller før selv musen hen over portrættet.</span><span class="if-tap">Før fingeren hen over portrættet og se detaljerne i vektorarbejdet.</span></p>
+            <p>Før musen (eller fingeren) hen over portrættet og se detaljerne i vektorarbejdet.</p>
           </div>
           <div class="p-try-stage">
             <div class="loupe-wrap" data-cursor="Zoom">
@@ -675,6 +706,6 @@
 
 </main>
 
-<script src="script.js"></script>
+<script src="script.js?v=12"></script>
 </body>
 </html>
